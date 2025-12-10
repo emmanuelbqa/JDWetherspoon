@@ -1,0 +1,17 @@
+{
+  "name": "jdwetherspoon-automation",
+  "version": "1.0.0",
+  "description": "JD Wetherspoon table selection automation tests",
+  "scripts": {
+    "test": "mkdir -p reports && cucumber-js --require-module ts-node/register --require 'features/step-definitions/**/*.ts' --require 'features/support/**/*.ts' --require '!features/support/**/*.d.ts' --format json:reports/cucumber_report.json",
+    "test:debug": "DEBUG=* npm test"
+  },
+  "devDependencies": {
+    "@cucumber/cucumber": "^10.0.0",
+    "@playwright/test": "^1.40.0",
+    "@types/node": "^20.10.0",
+    "cucumber-html-reporter": "^7.2.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.3.3"
+  }
+}
