@@ -1,6 +1,7 @@
 # JD Wetherspoon Automation Framework
 
-TypeScript Playwright Cucumber framework for testing pub selection functionality.
+TypeScript Playwright Cucumber framework with a single test case that tests pub selection functionality with reporter integrated.
+Initial task was to select a table and navigate to the menu, however this appears to be broken on the web but only works in the app. The pub selection process does not complete with the confirmation pop up. 
 
 ## Setup
 
